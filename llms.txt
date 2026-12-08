@@ -1,0 +1,27 @@
+# MarkerList
+
+> Control Ableton Live 11/12 setlists from a phone, tablet or computer over local Wi-Fi. Reorder songs and control playback. No Max for Live required.
+
+MarkerList is a standalone app for macOS and Windows 10/11 that turns the locators of an Ableton Live Arrangement View into a setlist you run from the stage, from any web browser on the local network (iPad, Android tablet, phone, computer) or from a MIDI controller. Works with every edition of Ableton Live 11 and 12. No Max for Live needed; the Ableton project is never modified. Current version: 1.9.3.
+
+Pricing (one-time payment, excl. tax): Access €19.99, Standard Solo €39.99, Standard Multi €69.99, Pro Multi €129.99. Free trial with every feature: sessions of up to 15 minutes, a pause of 5 minutes between them, up to 5 sessions per 24 hours, no account.
+
+## Main pages
+- [Home](https://markerlist.app/): features, devices, MIDI, redundancy, pricing, FAQ
+- [Try it in your browser](https://markerlist.app/try.html): the real tablet page with a simulated Ableton set
+- [Voice clips tool](https://markerlist.app/voice-clips/): spoken song and section names for your set
+- [Sample Ableton project](https://pub-98f4277386c246f7819571c7290db6ca.r2.dev/MarkerList-Demo-Project.zip): a ready-made set to try MarkerList in minutes
+
+## Guides
+- [Control Ableton from your phone](https://markerlist.app/control-ableton-from-phone.html): guide
+- [Ableton iPad controller](https://markerlist.app/ableton-ipad-controller.html): guide
+- [Ableton Live set controller](https://markerlist.app/ableton-live-set-controller.html): guide
+- [Ableton Arrangement View controller](https://markerlist.app/ableton-arrangement-view-controller.html): guide
+- [Ableton locators for live performance](https://markerlist.app/how-to-use-ableton-locators-for-live-performance.html): guide
+
+## Other languages
+- [Français](https://markerlist.app/index_fr.html), [Deutsch](https://markerlist.app/index-de.html), [Español](https://markerlist.app/index-es.html), [Português (Brasil)](https://markerlist.app/index-pt.html)
+
+## Contact
+- contact@markerlist.app
+- [YouTube](https://www.youtube.com/@MarkerList)
