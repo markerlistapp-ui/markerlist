@@ -13,6 +13,7 @@ Pricing (one-time payment, excl. tax): Access €19.99, Standard Solo €39.99, 
 - [Sample Ableton project](https://pub-98f4277386c246f7819571c7290db6ca.r2.dev/MarkerList-Demo-Project.zip): a ready-made set to try MarkerList in minutes
 
 ## Guides
+- [How to make a setlist in Ableton Live](https://markerlist.app/ableton-setlist.html): guide
 - [Control Ableton from your phone](https://markerlist.app/control-ableton-from-phone.html): guide
 - [Ableton iPad controller](https://markerlist.app/ableton-ipad-controller.html): guide
 - [Ableton Live set controller](https://markerlist.app/ableton-live-set-controller.html): guide

@@ -599,3 +599,17 @@ a[hidden]{display:none!important}
    Mesuré de 880 à 1320 px, dans les 5 langues, avec et sans barre de défilement de 17 px : aucun lien sur deux lignes, rien au-delà du bord utile, 12 px au moins entre la marque, le menu et le bloc de droite. */
 @media (max-width:1240px){.nav.has-menu .lang-chips{display:none}.nav.has-menu .lang-menu{display:block}}
 @media (max-width:1040px){.nav.has-menu .menu{display:none}}
+
+/* une seule option sous les formules : elle prend toute la largeur */
+.addon:only-child{grid-column:1/-1}
+/* 22/12 : sur téléphone, la démo passe en premier et devient le bouton principal (elle y fonctionne, le téléchargement non) ; le lien de téléchargement la suit, en bouton secondaire */
+@media (max-width:640px){
+  .hero-copy>.try-line{order:1}
+  .hero-copy>.cta-row{order:2}
+  .hero-copy>.fine{order:3}
+  .hero-copy>.checks{order:4}
+  .hero-copy .try-link{width:100%;justify-content:center;min-height:52px;padding:6px 10px;gap:6px;font-size:17px;text-align:center;border-radius:var(--r-btn);background:var(--btn-bg);color:var(--btn-ink)}
+  .hero-copy .try-link:hover{text-decoration:none;background:var(--btn-bg-hover)}
+  .hero-copy .try-link .ico{width:auto;height:auto;background:none}
+  .hero-copy .cta-row .btn-primary{background:transparent;color:var(--ink);border-color:var(--line-2)}
+}
